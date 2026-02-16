@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/ram-portifolio/static/css/main.fcdc0f42.css",
+    "main.js": "/ram-portifolio/static/js/main.fe87f03f.js",
+    "index.html": "/ram-portifolio/index.html",
+    "main.fcdc0f42.css.map": "/ram-portifolio/static/css/main.fcdc0f42.css.map",
+    "main.fe87f03f.js.map": "/ram-portifolio/static/js/main.fe87f03f.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.fcdc0f42.css",
+    "static/js/main.fe87f03f.js"
+  ]
+}
